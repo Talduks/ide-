@@ -1,0 +1,6 @@
+{
+  "name": "Mobile AI IDE",
+  "description": "A mobile-optimized IDE interface with an integrated AI development agent, styled like Visual Studio Code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
